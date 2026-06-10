@@ -1,0 +1,16 @@
+{
+  "artista": {
+    "nombre": "Andoni Euba",
+    "bio": "",
+    "contacto": ""
+  },
+  "exposicion": {
+    "titulo": "",
+    "subtitulo": "",
+    "fecha_inicio": "",
+    "fecha_fin": "",
+    "lugar": "",
+    "descripcion": ""
+  },
+  "obras": []
+}
